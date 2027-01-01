@@ -31,6 +31,20 @@
 <br clear="all">
 <ul><li>Rows of short videos and activities</li><li>Four doors by age, from 4 to 16, plus grown-ups</li><li>A sticker book, and class lists for teachers</li><li>Nothing saved leaves the device</li></ul>
 
+<h2>SNR WIDGET</h2>
+<p><img src="SNR-ART/SNR-SCENE-SNR-WIDGET.svg" width="410" alt="SNR WIDGET. Widget for iPhone and Mac. Status: in use on my Mac." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Widget for iPhone and Mac</b><br>In use on my Mac</p>
+<p>My GitHub streak and projects, in pixel art on my desktop.</p>
+<p>Made with Swift, SwiftUI and WidgetKit.</p>
+<br clear="all">
+<ul><li>Two designs, Squares and Rooftop, in several sizes</li><li>Shows my streak, my week and where each project is up to</li><li>Running on my Mac. The iPhone version is built but not installed yet</li><li>Reads only public GitHub pages, with no sign-in</li></ul>
+
+<h2>SNR REPO RADAR (Repo Radar)</h2>
+<p><img src="SNR-ART/SNR-SCENE-SNR-REPO-RADAR.svg" width="410" alt="SNR REPO RADAR (Repo Radar). AI agent for GitHub. Status: in trial." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>AI agent for GitHub</b><br>In trial</p>
+<p>Finds GitHub repos that suit my projects and checks each one is real.</p>
+<p>Made with Claude, JavaScript and CSS.</p>
+<br clear="all">
+<ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
+
 <h2>K-DEX KIDS</h2>
 <p><img src="SNR-ART/SNR-SCENE-K-DEX-KIDS.svg" width="410" alt="K-DEX KIDS. Pixel game, made at Gentypical. Status: in development." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Pixel game, made at Gentypical</b><br>In development</p>
 <p>Pick a hero, cross five realms and find the fragments to fix Earth.</p>
@@ -38,11 +52,18 @@
 <br clear="all">
 <ul><li>A browser adventure for players aged 7 to 12</li><li>Seven playable characters, five realms and two campaigns</li><li>Works with a keyboard, a controller or touch</li><li>A Gentypical product, still in development</li></ul>
 
-<h2>WORD POP</h2>
-<p><img src="SNR-ART/SNR-SCENE-WORD-POP.svg" width="410" alt="WORD POP. Typing game for children. Status: in development." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Typing game for children</b><br>In development</p>
-<p>Type the word and it pops. The last level is your own prompt.</p>
+<h2>KEY SMASH 3D</h2>
+<p><img src="SNR-ART/SNR-SCENE-KEY-SMASH-3D.svg" width="410" alt="KEY SMASH 3D. Typing game for children. Status: in development." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Typing game for children</b><br>In development</p>
+<p>Type the word to smash its 3D letters. The last level is your own prompt.</p>
+<p>Made with JavaScript and Three.js.</p>
+<br clear="all">
+<ul><li>Five levels, one for each part of a prompt, and five picture rounds</li><li>Age sets the words and the time</li><li>Each player keeps their own record</li><li>Stickers go into the K-DEX Kids sticker book</li></ul>
+
+<h2>WHICH ONE DID I MEAN?</h2>
+<p><img src="SNR-ART/SNR-SCENE-WHICH-ONE-DID-I-MEAN.svg" width="410" alt="WHICH ONE DID I MEAN? Describing game for children. Status: in development." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Describing game for children</b><br>In development</p>
+<p>One of the pictures is yours. Choose words until only yours fits.</p>
 <p>Made with HTML, CSS and JavaScript.</p>
 <br clear="all">
-<ul><li>Five levels, one for each part of a prompt</li><li>Age sets the words and the time</li><li>Each player keeps their own record</li><li>Stickers go into the K-DEX Kids sticker book</li></ul>
+<ul><li>Five levels, for ages 4 to 16</li><li>Play against the game or with a friend</li><li>No timer and no score</li><li>Ends in a prompt made from your clearest description</li></ul>
 
-<p>© 2026 Mr Senior. All rights reserved.</p>
+<p>© 2027 Mr Senior. All rights reserved.</p>
