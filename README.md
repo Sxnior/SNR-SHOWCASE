@@ -45,6 +45,13 @@
 <br clear="all">
 <ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
 
+<h2>SNR SAAS (Slipway)</h2>
+<p><img src="SNR-ART/SNR-SCENE-SNR-SAAS.svg" width="410" alt="SNR SAAS (Slipway). Video skills for Claude. Status: in use on my Mac." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Video skills for Claude</b><br>In use on my Mac</p>
+<p>Builds, checks and styles launch videos made from code.</p>
+<p>Made with HTML, GSAP and Claude.</p>
+<br clear="all">
+<ul><li>Three Claude skills: one builds the video, one checks it and one gives it the SNR look</li><li>Makes each video in wide and upright</li><li>Checks the wording, the reading time and every frame before a video is finished</li><li>Tested on example films so far</li></ul>
+
 <h2>K-DEX KIDS</h2>
 <p><img src="SNR-ART/SNR-SCENE-K-DEX-KIDS.svg" width="410" alt="K-DEX KIDS. Pixel game, made at Gentypical. Status: in development." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Pixel game, made at Gentypical</b><br>In development</p>
 <p>Pick a hero, cross five realms and find the fragments to fix Earth.</p>
