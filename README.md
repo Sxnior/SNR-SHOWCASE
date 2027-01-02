@@ -38,12 +38,12 @@
 <br clear="all">
 <ul><li>Two designs, Squares and Rooftop, in several sizes</li><li>Shows my streak, my week and where each project is up to</li><li>Running on my Mac. The iPhone version is built but not installed yet</li><li>Reads only public GitHub pages, with no sign-in</li></ul>
 
-<h2>SNR REPO RADAR (Repo Radar)</h2>
-<p><img src="SNR-ART/SNR-SCENE-SNR-REPO-RADAR.svg" width="410" alt="SNR REPO RADAR (Repo Radar). AI agent for GitHub. Status: in trial." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>AI agent for GitHub</b><br>In trial</p>
+<h2>REPO RADAR</h2>
+<p><img src="SNR-ART/SNR-SCENE-REPO-RADAR.svg" width="410" alt="REPO RADAR. AI agent for GitHub. Status: in use." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>AI agent for GitHub</b><br>In use</p>
 <p>Finds GitHub repos that suit my projects and checks each one is real.</p>
 <p>Made with Claude, JavaScript and CSS.</p>
 <br clear="all">
-<ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
+<ul><li>Made for my own use</li><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Has a search called Find: I type what I need and it suggests repos</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week</li></ul>
 
 <h2>SNR SAAS (Slipway)</h2>
 <p><img src="SNR-ART/SNR-SCENE-SNR-SAAS.svg" width="410" alt="SNR SAAS (Slipway). Video skills for Claude. Status: in use on my Mac." align="left"><img src="SNR-ART/SNR-GAP.svg" width="300" alt="" height="1"><br><b>Video skills for Claude</b><br>In use on my Mac</p>
